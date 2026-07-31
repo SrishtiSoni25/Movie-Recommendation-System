@@ -36,7 +36,6 @@ The recommendation engine uses movie metadata such as genres, keywords, cast, cr
 * NumPy
 * Scikit-learn
 * NLTK
-* Pickle
 
 ### Machine Learning
 
@@ -45,7 +44,7 @@ The recommendation engine uses movie metadata such as genres, keywords, cast, cr
 
 ### Frontend
 
-* Streamlit *(or Flask, if applicable)*
+* Streamlit 
 
 ### Dataset
 
